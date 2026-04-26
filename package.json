@@ -1,0 +1,25 @@
+{
+  "name": "his-query-helper",
+  "version": "1.0.0",
+  "description": "HIS查询辅助工具：帮助信息科快速查询和分析HIS日志、接口状态、异常报警",
+  "type": "module",
+  "main": "bin/his-query-helper.js",
+  "bin": {
+    "his-query-helper": "bin/his-query-helper.js"
+  },
+  "scripts": {
+    "analyze": "node bin/his-query-helper.js analyze",
+    "serve": "node bin/his-query-helper.js serve"
+  },
+  "keywords": [
+    "his",
+    "hospital",
+    "log",
+    "analyzer",
+    "healthcare"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}

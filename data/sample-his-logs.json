@@ -1,0 +1,22 @@
+[
+  {"timestamp": "2024-01-15T08:00:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 45ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:01:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/list 耗时 38ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:02:00.000Z", "level": "ERROR", "message": "接口异常: /api/patient/query - timeout"},
+  {"timestamp": "2024-01-15T08:03:00.000Z", "level": "WARN", "message": "接口响应慢: /api/order/create 耗时 6500ms"},
+  {"timestamp": "2024-01-15T08:04:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 52ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:05:00.000Z", "level": "INFO", "message": "接口调用: /api/fee/calculate 耗时 120ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:06:00.000Z", "level": "ERROR", "message": "接口异常: /api/fee/calculate - connection refused"},
+  {"timestamp": "2024-01-15T08:07:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 48ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:08:00.000Z", "level": "INFO", "message": "接口调用: /api/order/query 耗时 89ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:09:00.000Z", "level": "WARN", "message": "接口响应慢: /api/patient/query 耗时 8000ms"},
+  {"timestamp": "2024-01-15T08:10:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/list 耗时 41ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:11:00.000Z", "level": "ERROR", "message": "接口异常: /api/order/create - timeout"},
+  {"timestamp": "2024-01-15T08:12:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 55ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:13:00.000Z", "level": "INFO", "message": "接口调用: /api/fee/calculate 耗时 98ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:14:00.000Z", "level": "WARN", "message": "接口响应慢: /api/fee/calculate 耗时 6000ms"},
+  {"timestamp": "2024-01-15T08:15:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 43ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:16:00.000Z", "level": "INFO", "message": "接口调用: /api/order/query 耗时 76ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:17:00.000Z", "level": "ERROR", "message": "接口异常: /api/patient/list - connection refused"},
+  {"timestamp": "2024-01-15T08:18:00.000Z", "level": "INFO", "message": "接口调用: /api/patient/query 耗时 50ms 状态码 200"},
+  {"timestamp": "2024-01-15T08:19:00.000Z", "level": "INFO", "message": "接口调用: /api/fee/calculate 耗时 110ms 状态码 200"}
+]
